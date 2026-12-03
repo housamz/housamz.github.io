@@ -1,8 +1,8 @@
 name: "HMZ Lab"
-subtitle: "Web, Cloud & UX Consultancy · Dublin"
+subtitle: "Web, Cloud & UX Consultancy"
 domain: "www.hmz.ie"
 location: "Dublin, Ireland"
-copyright: "© 2003 - 2026 · Dublin, Ireland"
+start_year: "2008"
 
 web3forms:
   access_key: "c0e75f5c-b043-4f72-b03e-5930d688f5b9"
@@ -20,9 +20,9 @@ nav:
     href: "/#work"
   - label: "Clients"
     href: "/#clients"
-  - label: "How We Work"
+  - label: "Approach"
     href: "/#approach"
-  - label: "About the Lab"
+  - label: "About"
     href: "/#about"
 
 header_cta:

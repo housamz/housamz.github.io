@@ -12,7 +12,7 @@ items:
       - "WCAG Compliance"
       - "Design Systems"
 
-  - badge: "</>"
+  - badge: "&lt;/&gt;"
     badge_style: "bg-teal-50 text-tealSoft"
     title: "Web & Software Engineering"
     description: "We architect and build fast corporate websites, custom web applications, APIs, and internal business systems that replace fragmented spreadsheets with dependable software."
@@ -74,12 +74,3 @@ items:
       - "NLP Pipelines"
       - "Data Visualisation"
       - "Knowledge Graphs"
-
-  - badge: "⚡"
-    badge_style: "bg-emerald-50 text-emerald-700"
-    title: "Embedded Systems & Team Workshops"
-    description: "From custom electronics and ESP32 hardware prototyping to practical engineering workshops and full-stack upskilling sprints, we bring hands-on mastery to your team."
-    tags:
-      - "Hardware Prototyping"
-      - "Team Workshops"
-      - "Curriculum Design"
