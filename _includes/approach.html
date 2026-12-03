@@ -1,0 +1,19 @@
+{% assign ap = site.data.approach %}
+<section id="approach" class="max-w-6xl mx-auto px-6 py-20 border-b border-stone-200/70">
+  <div class="max-w-2xl mb-12">
+    <span class="text-xs font-bold uppercase tracking-wider text-brand">{{ ap.eyebrow }}</span>
+    <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-charcoal mt-2">{{ ap.heading }}</h2>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    {% for step in ap.steps %}
+      <div class="p-8 rounded-3xl bg-white border border-stone-200/80 shadow-soft">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full {{ step.badge_style }} font-extrabold text-sm mb-4">
+          {{ step.number }}
+        </span>
+        <h3 class="text-xl font-bold text-charcoal">{{ step.title }}</h3>
+        <p class="text-sm text-slateText mt-2.5 leading-relaxed">{{ step.description }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>

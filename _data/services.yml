@@ -1,0 +1,85 @@
+eyebrow: "Our Services"
+heading: "Everything you need to design, build, and run modern digital systems."
+intro: "From visual brand identity and technical translation to full-stack engineering, embedded prototyping, and managed cloud hosting, we cover the complete lifecycle under one roof."
+
+items:
+  - badge: "Ui"
+    badge_style: "bg-indigo-50 text-brand"
+    title: "UI/UX Design & Accessibility"
+    description: "We turn complex workflows into clean, intuitive interfaces. From reusable design systems to WCAG accessibility audits and ergonomic user flows, we design for every user."
+    tags:
+      - "UX Audits"
+      - "WCAG Compliance"
+      - "Design Systems"
+
+  - badge: "</>"
+    badge_style: "bg-teal-50 text-tealSoft"
+    title: "Web & Software Engineering"
+    description: "We architect and build fast corporate websites, custom web applications, APIs, and internal business systems that replace fragmented spreadsheets with dependable software."
+    tags:
+      - "React & TypeScript"
+      - "Python & Node.js"
+      - "Custom ERPs"
+
+  - badge: "☁"
+    badge_style: "bg-amber-50 text-amber-600"
+    title: "Cloud Consulting & Hosting"
+    description: "We help you choose, configure, and manage the right infrastructure—from private and hybrid cloud architecture to reliable web hosting, DNS/SSL automation, and Linux VMs."
+    tags:
+      - "Cloud Architecture"
+      - "Managed Hosting"
+      - "Linux & Proxmox"
+
+  - badge: "✒"
+    badge_style: "bg-rose-50 text-coralSoft"
+    title: "Graphic Design & Brand Identity"
+    description: "From corporate logos, visual guidelines, and print publications to bilingual RTL/LTR book layouts and packaging, we craft cohesive visual identities that stand out."
+    tags:
+      - "Brand Identity"
+      - "Print & Editorial"
+      - "InDesign & Vector"
+
+  - badge: "◈"
+    badge_style: "bg-purple-50 text-purple-700"
+    title: "Digital Design & Interactive Media"
+    description: "We create high-impact digital assets—responsive UI kits, interactive product demos, motion graphics, and custom iconography engineered for clarity across screens."
+    tags:
+      - "Digital Assets"
+      - "Interactive Demos"
+      - "Iconography"
+
+  - badge: "ع/A"
+    badge_style: "bg-sky-50 text-sky-700"
+    title: "Translation & Technical Localisation"
+    description: "Native-grade English and Arabic translation, software & hardware UI localisation, and bidirectional RTL engineering—bridging linguistic accuracy with technical precision."
+    tags:
+      - "English ↔ Arabic"
+      - "Software & Device UI"
+      - "RTL Engineering"
+
+  - badge: "✦"
+    badge_style: "bg-orange-50 text-orange-700"
+    title: "Technical Advisory & Audits"
+    description: "Need an independent technical partner? We audit existing codebases, untangle legacy bottlenecks, and translate commercial goals into clear, actionable engineering roadmaps."
+    tags:
+      - "Architecture Reviews"
+      - "Digital Transformation"
+      - "Vendor Neutral"
+
+  - badge: "AI"
+    badge_style: "bg-violet-50 text-violet-700"
+    title: "AI, NLP & Data Interfaces"
+    description: "We bridge the gap between complex data models and everyday users—building intuitive dashboards, semantic search tools, and language-processing workflows that teams actually use."
+    tags:
+      - "NLP Pipelines"
+      - "Data Visualisation"
+      - "Knowledge Graphs"
+
+  - badge: "⚡"
+    badge_style: "bg-emerald-50 text-emerald-700"
+    title: "Embedded Systems & Team Workshops"
+    description: "From custom electronics and ESP32 hardware prototyping to practical engineering workshops and full-stack upskilling sprints, we bring hands-on mastery to your team."
+    tags:
+      - "Hardware Prototyping"
+      - "Team Workshops"
+      - "Curriculum Design"

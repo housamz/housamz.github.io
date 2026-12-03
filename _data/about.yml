@@ -1,0 +1,23 @@
+eyebrow: "About HMZ Lab"
+heading: "Senior engineering leadership without agency bloat."
+paragraphs:
+  - "Founded in Dublin by <strong class='text-charcoal'>Housam Ziad</strong>, HMZ Lab brings together nearly three decades of hands-on experience across enterprise cloud infrastructure, AI & data analytics research, commercial web delivery, and university-level technical education."
+  - "When you work with HMZ Lab, you work directly with the people designing your interfaces, architecting your systems, and solving your hardest technical challenges—never handed off to junior layers."
+
+metrics:
+  - value: "25+ Yrs"
+    value_color: "text-brand"
+    title: "Engineering & Design"
+    subtitle: "From hardware circuits to enterprise cloud platforms."
+  - value: "160+"
+    value_color: "text-tealSoft"
+    title: "Web Platforms Delivered"
+    subtitle: "Across SMEs, research centres, and Fortune 500 brands."
+  - value: "96%"
+    value_color: "text-charcoal"
+    title: "Accessibility Benchmark"
+    subtitle: "Proven WCAG compliance on mission-critical cloud UIs."
+  - value: "EN / AR"
+    value_color: "text-amber-600"
+    title: "Bilingual & Global"
+    subtitle: "Deep expertise in internationalisation and RTL product UX."

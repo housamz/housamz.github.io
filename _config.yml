@@ -1,0 +1,20 @@
+title: "HMZ Lab"
+url: "https://www.hmz.ie"
+baseurl: ""
+markdown: kramdown
+permalink: /work/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "project"
+
+exclude:
+  - node_modules
+  - package.json
+  - package-lock.json
+  - Gemfile
+  - Gemfile.lock
+  - README.md

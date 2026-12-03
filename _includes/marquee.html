@@ -1,0 +1,49 @@
+{% assign m = site.data.marquee %}
+<section aria-label="Skills and Technologies Marquee" class="py-10 bg-sand/70 border-b border-stone-200/70 overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6 mb-5 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slateText">
+    <span>{{ m.eyebrow }}</span>
+    <span class="hidden sm:inline font-medium normal-case text-slateText/80">{{ m.hint }}</span>
+  </div>
+
+  <div class="marquee-wrapper marquee-mask space-y-3.5">
+    <!-- Row 1: Right-to-Left Skills -->
+    <div class="overflow-hidden">
+      <div class="animate-marquee-rtl gap-3 pr-3">
+        {% for pass in (1..2) %}
+          <div class="{% if pass == 2 %}marquee-clone {% endif %}flex items-center gap-3 shrink-0" {% if pass == 2 %}aria-hidden="true"{% endif %}>
+            {% for skill in m.skills %}
+              <span class="px-4 py-2 rounded-full bg-white border border-stone-200/90 shadow-2xs text-xs font-bold text-charcoal flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full {{ skill.dot }}"></span>{{ skill.name }}
+              </span>
+            {% endfor %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- Row 2: Left-to-Right Technologies -->
+    <div class="overflow-hidden">
+      <div class="animate-marquee-ltr gap-3 pr-3">
+        {% for pass in (1..2) %}
+          <div class="{% if pass == 2 %}marquee-clone {% endif %}flex items-center gap-3 shrink-0" {% if pass == 2 %}aria-hidden="true"{% endif %}>
+            {% for tech in m.technologies %}
+              {% case tech.variant %}
+                {% when "indigo" %}
+                  {% assign badge_cls = "bg-indigo-50 text-indigo-950 border border-indigo-200/80 font-semibold" %}
+                {% when "teal" %}
+                  {% assign badge_cls = "bg-teal-50 text-teal-950 border border-teal-200/80 font-semibold" %}
+                {% when "amber" %}
+                  {% assign badge_cls = "bg-amber-50 text-amber-950 border border-amber-200/80 font-semibold" %}
+                {% when "purple" %}
+                  {% assign badge_cls = "bg-purple-50 text-purple-950 border border-purple-200/80 font-semibold" %}
+                {% else %}
+                  {% assign badge_cls = "bg-charcoal text-cream font-semibold tracking-tight" %}
+              {% endcase %}
+              <span class="px-4 py-2 rounded-full text-xs {{ badge_cls }}">{{ tech.name }}</span>
+            {% endfor %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+{% assign h = site.data.site.hero %} {% assign b = site.data.site.acronym_banner
+%}
+<section
+  class="hero-glow pt-14 pb-16 border-b border-stone-200/70"
+>
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-4xl">
+      <h1
+        class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-charcoal leading-[1.12]"
+      >
+        {{ h.headline_part1 }}
+        <span class="font-serif italic font-medium text-brand"
+          >{{ h.headline_accent1 }}</span
+        >{{ h.headline_part2 }}
+        <span class="font-serif italic font-medium text-tealSoft"
+          >{{ h.headline_accent2 }}</span
+        >{{ h.headline_part3 }}
+      </h1>
+
+      <p
+        class="mt-6 text-lg md:text-xl text-slateText leading-relaxed max-w-2xl"
+      >
+        {{ h.description }}
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a
+          href="{{ h.primary_cta.href | relative_url }}"
+          class="pill-bounce px-7 py-4 rounded-full bg-brand text-white font-bold text-sm shadow-lift hover:bg-indigo-700 transition-colors"
+        >
+          {{ h.primary_cta.label }}
+        </a>
+        <a
+          href="{{ h.secondary_cta.href | relative_url }}"
+          class="pill-bounce px-7 py-4 rounded-full bg-white text-charcoal border border-stone-200 font-semibold text-sm hover:border-brand transition-colors"
+        >
+          {{ h.secondary_cta.label }}
+        </a>
+      </div>
+    </div>
+
+    <div
+      class="mt-14 p-6 md:p-8 rounded-3xl bg-white/90 border border-stone-200/80 shadow-soft"
+    >
+      <div
+        class="flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+      >
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand"
+            >{{ b.eyebrow }}</span
+          >
+          <h2 class="text-xl md:text-2xl font-extrabold text-charcoal mt-1">
+            {% for item in b.letters %} {{ item.prefix }}<span
+              class="{{ item.color_class }}"
+              >{{ item.letter }}</span
+            >{{ item.word }} {% endfor %}
+            <span
+              class="font-serif italic font-normal text-slateText block sm:inline sm:ml-2"
+              >{{ b.tagline }}</span
+            >
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 text-xs font-semibold">
+          {% for pillar in b.pillars %}
+          <span class="px-3.5 py-2 rounded-2xl {{ pillar.style }}"
+            >{{ pillar.label }}</span
+          >
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

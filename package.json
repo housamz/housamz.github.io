@@ -1,0 +1,12 @@
+{
+  "name": "hmz-lab-site",
+  "private": true,
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --minify",
+    "watch:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}

@@ -1,0 +1,98 @@
+name: "HMZ Lab"
+subtitle: "Web, Cloud & UX Consultancy · Dublin"
+domain: "www.hmz.ie"
+location: "Dublin, Ireland"
+copyright: "© 2003 - 2026 · Dublin, Ireland"
+
+web3forms:
+  access_key: "c0e75f5c-b043-4f72-b03e-5930d688f5b9"
+  subject_prefix: "HMZ Lab Project Inquiry"
+  from_name: "HMZ Lab Website"
+
+meta:
+  title: "HMZ Lab — Web, Cloud & UX Consultancy | Dublin"
+  description: "HMZ Lab (hmz.ie) — Human Mastery in every Zone. A Dublin-based software engineering, UI/UX design, cloud architecture, and managed hosting consultancy."
+
+nav:
+  - label: "Services"
+    href: "/#services"
+  - label: "Our Work"
+    href: "/#work"
+  - label: "Clients"
+    href: "/#clients"
+  - label: "How We Work"
+    href: "/#approach"
+  - label: "About the Lab"
+    href: "/#about"
+
+header_cta:
+  label: "Start a Project"
+  href: "/#start-project"
+
+hero:
+  prompt_prefix: "Have a project in mind?"
+  prompt_cta: "Click here to tell us about it →"
+  prompt_href: "/#start-project"
+  headline_part1: "We design"
+  headline_accent1: "human-centred interfaces"
+  headline_part2: ", engineer"
+  headline_accent2: "scalable software"
+  headline_part3: ", and simplify the cloud."
+  description: "<strong>HMZ Lab</strong> is an independent digital engineering and technology consultancy in Dublin. We partner with ambitious teams to build web platforms, refine UI/UX, architect cloud & hosting infrastructure, and turn complex ideas into reliable products."
+  primary_cta:
+    label: "Have a Project? Click Here →"
+    href: "/#start-project"
+  secondary_cta:
+    label: "Explore Our Services"
+    href: "/#services"
+
+acronym_banner:
+  eyebrow: "The HMZ Lab Philosophy"
+  letters:
+    - letter: "H"
+      word: "uman"
+      color_class: "text-brand"
+    - letter: "M"
+      word: "astery"
+      color_class: "text-brand"
+    - prefix: "in every "
+      letter: "Z"
+      word: "one"
+      color_class: "text-tealSoft"
+  tagline: "— From Interface to Infrastructure"
+  pillars:
+    - label: "UI / UX & Accessibility"
+      style: "bg-indigo-50 text-indigo-900"
+    - label: "Web & Software Engineering"
+      style: "bg-teal-50 text-teal-900"
+    - label: "Graphic & Digital Design"
+      style: "bg-purple-50 text-purple-900"
+    - label: "Translation & Localisation"
+      style: "bg-sky-50 text-sky-900"
+    - label: "Cloud & Managed Hosting"
+      style: "bg-amber-50 text-amber-900"
+
+cta_section:
+  badge: "Start a Project with HMZ Lab"
+  heading: "Tell us what you’re building—we’ll help you bring it to life."
+  description: "Pick a focus area below, share a few details, and we’ll get back to you within one business day."
+  topics:
+    - "Web Platform / Website Build"
+    - "UI/UX & Accessibility"
+    - "Graphic & Digital Design"
+    - "Translation & Localisation"
+    - "Cloud & Hosting"
+    - "Custom Software / ERP"
+    - "Advisory & Training"
+  form:
+    name_label: "Your Name"
+    name_placeholder: "Alex Murphy"
+    email_label: "Work Email"
+    email_placeholder: "alex@company.ie"
+    message_label: "Project Brief"
+    message_placeholder: "Tell us about your goals, timeline, or current challenges..."
+    submit_label: "Send Project Inquiry →"
+    submitting_label: "Sending..."
+    success_title: "Thank you! Your inquiry is on its way."
+    success_body: "We’ve received your project details and will reply within one business day."
+    error_body: "Something went wrong sending your message. Please try again in a moment."

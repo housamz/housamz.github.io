@@ -1,0 +1,51 @@
+{% assign cl = site.data.clients %}
+<section
+  id="clients"
+  class="max-w-6xl mx-auto px-6 py-20 border-b border-stone-200/70"
+>
+  <div class="max-w-2xl mb-10">
+    <span class="text-xs font-bold uppercase tracking-wider text-brand"
+      >{{ cl.eyebrow }}</span
+    >
+    <h2
+      class="text-3xl md:text-4xl font-extrabold tracking-tight text-charcoal mt-2"
+    >
+      {{ cl.heading }}
+    </h2>
+    {% if cl.note %}
+    <p class="text-sm text-slateText mt-3 leading-relaxed">{{ cl.note }}</p>
+    {% endif %}
+  </div>
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+    {% for client in cl.items %} {% assign logo_exists = false %} {% for
+    static_file in site.static_files %} {% if static_file.path == client.logo %}
+    {% assign logo_exists = true %} {% endif %} {% endfor %}
+
+    <div
+      class="card-hover group p-6 rounded-3xl bg-white border border-stone-200/80 shadow-soft flex flex-col items-center justify-center text-center min-h-[120px]"
+    >
+      {% if logo_exists %}
+      <img
+        src="{{ client.logo | relative_url }}"
+        alt="{{ client.name }} logo"
+        loading="lazy"
+        class="max-h-9 w-auto object-contain grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 dark:brightness-0 dark:invert dark:opacity-75 dark:group-hover:opacity-100 transition-all"
+      />
+      {% else %}
+      <span
+        class="font-extrabold tracking-tight text-lg text-charcoal/80 group-hover:text-brand transition-colors"
+      >
+        {{ client.name }}
+      </span>
+      {% endif %} {% if client.sector %}
+      <span
+        class="mt-2.5 text-[11px] font-semibold uppercase tracking-wider text-slateText/75"
+      >
+        {{ client.sector }}
+      </span>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>

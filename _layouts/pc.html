@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  {% include head.html %}
+  <body
+    class="font-sans antialiased selection:bg-brand selection:text-white flex min-h-screen flex-col"
+  >
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-charcoal focus:text-white focus:px-4 focus:py-2 focus:rounded-full text-sm"
+    >
+      Skip to content
+    </a>
+
+    <!-- Standalone Peace Commissioner Header -->
+    <header
+      class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-stone-200/60"
+    >
+      <div
+        class="max-w-5xl mx-auto px-6 h-20 flex items-center justify-between"
+      >
+        <div>
+          <span
+            class="font-extrabold text-base sm:text-lg tracking-tight text-charcoal block leading-tight"
+          >
+            Housam Ziad - Peace Commissioner
+          </span>
+          <span class="text-xs text-slateText font-medium hidden sm:block">
+            County Dublin &amp; Adjacent Counties
+          </span>
+        </div>
+
+
+
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Theme: System"
+            class="p-2.5 rounded-full bg-white border border-stone-200 text-charcoal hover:border-brand transition-colors cursor-pointer text-xs font-bold flex items-center gap-1.5"
+          >
+            <span id="theme-icon" aria-hidden="true">◐</span>
+          </button>
+
+          <a
+            href="#book-appointment"
+            class="px-5 py-2.5 rounded-full bg-charcoal text-white text-xs sm:text-sm font-semibold hover:bg-brand transition-colors shadow-sm"
+          >
+            Book Appointment
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="flex-1">{{ content }}</main>
+
+    <!-- Standalone Peace Commissioner Footer -->
+    <footer class="border-t border-stone-200/70 py-10 bg-cream">
+      <div
+        class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slateText"
+      >
+        <div class="font-semibold text-charcoal">
+          Housam Ziad - Peace Commissioner
+        </div>
+        <div>© 2026 · County Dublin, Ireland</div>
+      </div>
+    </footer>
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  {% include head.html %}
+  <body class="font-sans antialiased selection:bg-brand selection:text-white">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-charcoal focus:text-white focus:px-4 focus:py-2 focus:rounded-full text-sm">
+      Skip to content
+    </a>
+
+    {% include header.html %}
+
+    <main id="main">
+      {{ content }}
+    </main>
+
+    {% include footer.html %}
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  </body>
+</html>

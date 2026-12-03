@@ -1,0 +1,51 @@
+{% assign s = site.data.site %}
+<header
+  class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-stone-200/60"
+>
+  <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+    <a href="{{ '/' | relative_url }}" class="group flex items-center gap-1.5">
+      <div>{% include logo.html %}</div>
+      <div>
+        <span
+          class="font-extrabold text-lg tracking-tight text-charcoal block leading-none"
+          >{{ s.name }}</span
+        >
+        <span class="hidden md:block text-xs text-slateText font-medium"
+          >{{ s.subtitle }}</span
+        >
+      </div>
+    </a>
+
+    <nav
+      aria-label="Main Navigation"
+      class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slateText"
+    >
+      {% for item in s.nav %}
+      <a
+        href="{{ item.href | relative_url }}"
+        class="hover:text-brand transition-colors"
+        >{{ item.label }}</a
+      >
+      {% endfor %}
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <button
+        type="button"
+        id="theme-toggle"
+        aria-label="Toggle color theme"
+        title="Theme: System"
+        class="p-2.5 rounded-full bg-white border border-stone-200 text-charcoal hover:border-brand transition-colors cursor-pointer text-xs font-bold flex items-center gap-1.5"
+      >
+        <span id="theme-icon" aria-hidden="true">◐</span>
+      </button>
+
+      <a
+        href="{{ s.header_cta.href | relative_url }}"
+        class="px-5 py-2.5 rounded-full bg-charcoal text-white dark:bg-brand dark:text-white text-sm font-semibold hover:bg-brand transition-colors shadow-sm"
+      >
+        {{ s.header_cta.label }}
+      </a>
+    </div>
+  </div>
+</header>

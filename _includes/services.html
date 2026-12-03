@@ -1,0 +1,27 @@
+{% assign sv = site.data.services %}
+<section id="services" class="max-w-6xl mx-auto px-6 py-20">
+  <div class="max-w-2xl mb-12">
+    <span class="text-xs font-bold uppercase tracking-wider text-brand">{{ sv.eyebrow }}</span>
+    <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-charcoal mt-2">{{ sv.heading }}</h2>
+    <p class="text-slateText text-base mt-3 leading-relaxed">{{ sv.intro }}</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {% for item in sv.items %}
+      <div class="card-hover p-7 rounded-3xl bg-white border border-stone-200/80 shadow-soft flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl {{ item.badge_style }} flex items-center justify-center font-serif italic text-xl font-semibold mb-5">
+            {{ item.badge }}
+          </div>
+          <h3 class="text-xl font-bold text-charcoal">{{ item.title }}</h3>
+          <p class="text-sm text-slateText mt-3 leading-relaxed">{{ item.description }}</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-stone-100 flex flex-wrap gap-1.5 text-xs font-medium text-slateText">
+          {% for tag in item.tags %}
+            <span class="px-2.5 py-1 rounded-lg bg-sand">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>

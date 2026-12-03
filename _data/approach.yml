@@ -1,0 +1,18 @@
+eyebrow: "How We Work"
+heading: "Straightforward collaboration, from first conversation to launch."
+
+steps:
+  - number: "1"
+    badge_style: "bg-indigo-50 text-brand"
+    title: "Clarity & Discovery"
+    description: "We start by listening. Before recommending a single framework or cloud provider, we map your business goals, user needs, and existing bottlenecks into a clear, jargon-free plan."
+
+  - number: "2"
+    badge_style: "bg-teal-50 text-tealSoft"
+    title: "Iterative Craft"
+    description: "We design and engineer in transparent, weekly milestones—combining accessible UI/UX with clean, maintainable code so you see real progress early and often."
+
+  - number: "3"
+    badge_style: "bg-amber-50 text-amber-700"
+    title: "Resilient Handover or Hosting"
+    description: "We deploy your system on fast, secure infrastructure with zero vendor lock-in—and train your team so you own every line of code, domain, and workflow with confidence."

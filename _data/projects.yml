@@ -1,0 +1,17 @@
+eyebrow: "Proven Track Record"
+heading: "Selected Systems & Client Impact"
+read_more_label: "Read Case Study →"
+
+filters:
+  - id: "all"
+    label: "All Work"
+  - id: "cloud"
+    label: "Cloud & Enterprise"
+  - id: "web"
+    label: "Web & Brands"
+  - id: "design"
+    label: "Design & Translation"
+  - id: "ai"
+    label: "AI & Data"
+  - id: "systems"
+    label: "Business Systems"
